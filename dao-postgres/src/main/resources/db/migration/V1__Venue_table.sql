@@ -1,4 +1,4 @@
-CREATE TABLE venue
+CREATE TABLE if not exists venue
 (
     brand        VARCHAR(255) NOT NULL,
     provider     VARCHAR(255) NOT NULL,
