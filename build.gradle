@@ -5,6 +5,12 @@ plugins {
     id 'io.spring.dependency-management' version "${springDependencyManagementVersion}"
 }
 
+allprojects {
+    repositories {
+        mavenCentral()
+    }
+}
+
 wrapper {
     gradleVersion = '8.5'
 }

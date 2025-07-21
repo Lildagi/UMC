@@ -1,0 +1,15 @@
+type Event {
+    id: ID!
+    referenceId: String!
+    name: String!
+    startTime: String!
+    endTime: String!
+    venues: [Venue!]!
+}
+
+input CreateEventInput {
+    venueReferenceId: ID!
+    name: String!
+    startTime: String!
+    endTime: String!
+}
