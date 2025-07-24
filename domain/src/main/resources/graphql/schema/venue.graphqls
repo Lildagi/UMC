@@ -1,7 +1,9 @@
 type Venue {
-    id: ID!
-    externalId: FullExternalId!
-    name: String!
+  id: ID!
+  externalId: FullExternalId!
+  name: String!
+  events: [Event!]!
+  latestEvents(limit: Int = 5): [Event!]!
 }
 
 input SaveVenueInput {
