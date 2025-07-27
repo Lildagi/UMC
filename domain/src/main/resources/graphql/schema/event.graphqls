@@ -1,0 +1,25 @@
+"""Событие"""
+type Event {
+    """Идентификатор"""
+    id: ID!
+    """Наименование"""
+    name: String!
+    """Время начала"""
+    startTime: LocalDateTime!
+    """Время окончания"""
+    endTime: LocalDateTime!
+    """Место проведения"""
+    venue: Venue!
+}
+
+"""Данные для создания события"""
+input CreateEventInput {
+    """Суррогатный идентификатор места проведения"""
+    venueReferenceId: String!
+    """Наименование"""
+    name: String!
+    """Время начала"""
+    startTime: LocalDateTime!
+    """Время окончания"""
+    endTime: LocalDateTime!
+}

@@ -1,3 +1,5 @@
+apply from: "${rootProject.rootDir}/gradle/graphql.gradle"
+
 dependencies {
     implementation project(':domain')
     implementation project(':api-graphql')
@@ -5,4 +7,7 @@ dependencies {
 
     implementation 'org.springframework.boot:spring-boot-starter'
     implementation "org.springframework.boot:spring-boot-starter-actuator"
+
+    testImplementation 'org.flywaydb:flyway-core'
+    testImplementation 'org.flywaydb:flyway-database-postgresql'
 }

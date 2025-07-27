@@ -3,6 +3,9 @@ package ru.mts.media.platform.umc.dao.postgres.venue;
 import jakarta.persistence.*;
 import lombok.Data;
 import ru.mts.media.platform.umc.dao.postgres.common.FullExternalIdPk;
+import ru.mts.media.platform.umc.dao.postgres.event.EventPgEntity;
+
+import java.util.List;
 
 @Entity
 @Data
@@ -26,4 +29,7 @@ public class VenuePgEntity {
     private String referenceId;
 
     private String name;
+
+    @OneToMany(mappedBy = "venue", cascade = CascadeType.ALL, orphanRemoval = true)
+    private List<EventPgEntity> events;
 }

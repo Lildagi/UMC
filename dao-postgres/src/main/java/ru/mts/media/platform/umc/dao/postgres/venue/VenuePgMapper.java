@@ -10,12 +10,14 @@ import static org.mapstruct.MappingConstants.ComponentModel.SPRING;
 
 @Mapper(componentModel = SPRING)
 public interface VenuePgMapper {
+    @Mapping(target = "events", ignore = true)
     @Mapping(target = "externalId.brandId", source = "brand")
     @Mapping(target = "externalId.providerId", source = "provider")
     @Mapping(target = "externalId.externalId", source = "externalId")
     @Mapping(target = "id", source = "referenceId")
     Venue asModel(VenuePgEntity venuePg);
 
+    @Mapping(target = "events", ignore = true)
     @Mapping(target = "referenceId", source = "id")
     @Mapping(target = "brand", source = "externalId.brandId")
     @Mapping(target = "provider", source = "externalId.providerId")
