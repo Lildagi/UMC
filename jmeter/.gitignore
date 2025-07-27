@@ -1,0 +1,5 @@
+*.csv
+*.jtl
+*.log
+
+report-dashboard/

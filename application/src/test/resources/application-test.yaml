@@ -1,0 +1,13 @@
+spring:
+  config:
+    import:
+      - "optional:classpath:/config/postgres.yaml"
+      - "optional:classpath:/config/graphql.yaml"
+      - "optional:classpath:/config/db.migration/V2__Event_table.sql"
+      - "optional:classpath:/config/db.migration/V1__Venue_table.sql"
+
+  flyway:
+    enabled: true
+    locations: classpath:db.migration
+    baseline-on-migrate: true
+    schemas: public
