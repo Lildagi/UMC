@@ -9,6 +9,10 @@ wrapper {
     gradleVersion = '8.5'
 }
 
+repositories {
+    mavenCentral()
+}
+
 // Top-level build configuration
 subprojects {
 

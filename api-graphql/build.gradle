@@ -12,3 +12,7 @@ generateJava {
     packageName = 'ru.mts.media.platform.umc.api.gql'
     generateClient = false
 }
+
+repositories {
+    mavenCentral()
+}
