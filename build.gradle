@@ -10,6 +10,12 @@ wrapper {
 }
 
 // Top-level build configuration
+allprojects {
+    repositories {
+        mavenCentral()
+    }
+}
+
 subprojects {
 
     apply plugin: 'java'
@@ -38,7 +44,7 @@ subprojects {
         annotationProcessor "org.mapstruct:mapstruct-processor:${mapstructVersion}"
         annotationProcessor "org.projectlombok:lombok-mapstruct-binding:0.2.0"
 
-        // implementation 'org.springframework.boot:spring-boot-starter'
+        implementation 'org.springframework.boot:spring-boot-starter'
         testImplementation 'org.springframework.boot:spring-boot-starter-test'
     }
 

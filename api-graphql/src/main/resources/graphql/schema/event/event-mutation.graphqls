@@ -1,0 +1,6 @@
+extend type Mutation {
+    saveEvent(
+        id: FullExternalIdInput!
+        input: SaveEventInput!,
+    ): Event
+} 
