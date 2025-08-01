@@ -1,3 +1,22 @@
+По задаче выполнено:
+- Создана сущность Event с полями id, name, startTime, endTime, venues
+- Добавлена связь Many-to-Many между Event и Venue через таблицу event_venue
+- Реализованы GraphQL queries: events, eventByReferenceId
+- Реализована GraphQL mutation: saveEvent
+- Добавлены DataLoader для решения N+1 проблемы
+- Созданы юнит тесты для всех компонентов
+
+Нужно доработать:
+- Добавить валидацию входных данных с @Valid и custom validators
+- Реализовать обработку ошибок с GraphQL error types
+- Добавить health checks для БД и внешних сервисов
+- Добавить логирование, мониторинг
+
+
+
+
+
+
 # 📌 Тестовое задание: Senior Java Developer (Spring Boot, Netflix DGS, PostgreSQL)
 
 Добро пожаловать! Цель этого задания — кратко оценить ваши реальные навыки разработки на Java с использованием Spring Boot, Netflix DGS и сопутствующих технологий, а также умение эффективно ориентироваться в существующем коде и развивать его.

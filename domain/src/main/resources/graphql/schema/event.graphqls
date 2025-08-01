@@ -1,0 +1,15 @@
+type Event {
+    id: ID!
+    externalId: FullExternalId!
+    name: String!
+    startTime: DateTime!
+    endTime: DateTime!
+    venues: [Venue!]!
+}
+
+input SaveEventInput {
+    name: String!
+    startTime: DateTime!
+    endTime: DateTime!
+    venueReferenceIds: [String!]!
+} 

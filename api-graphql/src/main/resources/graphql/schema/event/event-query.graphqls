@@ -1,0 +1,4 @@
+extend type Query {
+    events: [Event!]!
+    eventByReferenceId(id: String!): Event
+} 
