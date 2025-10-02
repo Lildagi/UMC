@@ -1,0 +1,16 @@
+scalar DateTime @specifiedBy(url: "https://scalars.graphql.org/andimarek/date-time")
+
+type Event {
+    id: ID!
+    venue: [Venue]
+    name: String!
+    startTime: DateTime!
+    endTime: DateTime!
+}
+
+input SaveEventInput {
+    venueReferenceId: String!
+    name: String!
+    startTime: DateTime!
+    endTime: DateTime!
+}

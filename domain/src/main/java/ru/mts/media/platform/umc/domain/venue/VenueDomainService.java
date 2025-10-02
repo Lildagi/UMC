@@ -7,6 +7,8 @@ import ru.mts.media.platform.umc.domain.gql.types.FullExternalId;
 import ru.mts.media.platform.umc.domain.gql.types.SaveVenueInput;
 import ru.mts.media.platform.umc.domain.gql.types.Venue;
 
+import java.util.Map;
+import java.util.Set;
 import java.util.function.Function;
 
 @Service
@@ -25,6 +27,10 @@ public class VenueDomainService {
         eventPublisher.publishEvent(evt);
 
         return evt;
+    }
+
+    public Map<String, Venue> getVenuesByRefIds(Set<String> refIds) {
+        return sot.getVenuesByRefIds(refIds);
     }
 
     private Function<Venue, Venue> applyPatch(SaveVenueInput updates) {

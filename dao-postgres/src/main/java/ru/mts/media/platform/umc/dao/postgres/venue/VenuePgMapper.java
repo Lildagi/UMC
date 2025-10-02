@@ -14,6 +14,7 @@ public interface VenuePgMapper {
     @Mapping(target = "externalId.providerId", source = "provider")
     @Mapping(target = "externalId.externalId", source = "externalId")
     @Mapping(target = "id", source = "referenceId")
+    @Mapping(target = "events", ignore = true)
     Venue asModel(VenuePgEntity venuePg);
 
     @Mapping(target = "referenceId", source = "id")
